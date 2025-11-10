@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile - ADELIO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="profil1.jpg" alt="Profile Picture" class="profile-pic">
+        <div class="header-text">
+            <h1>Adelio Alfaro Ozora Lumban Tobing</h1>
+            <p>X PPLG</p>
+        </div>
+    </header>
+    
+    <main class="main-container">
+        <nav class="side-navbar">
+            <ul>
+                <li><a href="#" onclick="showContent('biodata')">Biodata</a></li>
+                <li><a href="#" onclick="showContent('education')">Education</a></li>
+                <li><a href="#" onclick="showContent('experience')">Experience</a></li>
+                <li><a href="#" onclick="showContent('skills')">Skills</a></li>
+                <li><a href="#" onclick="showContent('publication')">Publication</a></li>
+            </ul>
+        </nav>
+
+        <section class="main-content">
+            <div id="biodata" class="content-item">
+                <h2>Biodata</h2>
+                <div class="grid-container">
+                    <div class="grid-item">
+                        <span>NAME</span>
+                        <h4>Adelio Alfaro Ozora Lumban Tobing</h4>
+                    </div>
+                    <div class="grid-item">
+                        <span>AGAMA</span>
+                        <h4>KRISTEN</h4>
+                    </div>
+                    <div class="grid-item">
+                        <span>TEMPAT LAHIR</span>
+                        <h4>MEDAN</h4>
+                    </div>
+                    <div class="grid-item">
+                        <span>TANGGAL LAHIR</span>
+                        <h4>21 MEI 2010</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div id="education" class="content-item hidden">
+                <h2>Education History</h2>
+                <div class="timeline-item">
+                <div class="timeline-item">2016 - 2017</div>
+                    <div class="timeline-content"> 
+                        <h3>SD Tegal Jaya</h3>
+                        <p>Menyelesaikan pendidikan Kelas 1</p>
+                    </div>
+                <div class="timeline-item">2017 - 2018</div>
+                    <div class="timeline-content"> 
+                        <h3>SD Methodist 5</h3>
+                        <p>Menyelesaikan pendidikan Kelas 2</p>
+                    </div>
+                <div class="timeline-item">2018 - 2022</div>
+                    <div class="timeline-content"> 
+                        <h3>Integritas Bangsa</h3>
+                        <p>Menyelesaikan pendidikan Kelas 3-6</p>
+                    </div>
+                <div class="timeline-item">2022 - 2025</div>
+                    <div class="timeline-content"> 
+                        <h3>Smp Kristen Kalam Kudus 1 Batam</h3>
+                        <p>Menyelesaikan pendidikan Kelas 7-9</p>
+                    </div>
+                    <div class="timeline-item">2025 - Sekarang </div>
+                    <div class="timeline-content"> 
+                        <h3>Smk MultiStudiHighSchool</h3>
+                        <p>Melanjutkan pendidikan</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="experience" class="content-item hidden">
+                <h2>Experience</h2>
+                <div class="experience-list">
+                    <div class="experience-item">
+                        <p>Anak Basket - Bass (2024)</p>
+                    </div>
+                    <div class="experience-item">
+                        <p>Anak Basket - Rajawali (2024-2025)</p>
+                    </div>
+                    <div class="experience-item">
+                        <p>Robotic (2025)</p>
+                    </div>
+                    <div class="experience-item">
+                        <p>Olimpiade Inggris (Medali Silver)</p>
+                    </div>
+                    <div class="experience-item">
+                        <p>CYBER SECURITY (2025)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="skills" class="content-item hidden">
+                <h2>Skills</h2>
+                <div class="skill-card">
+                        <h5>Soft Skills</h5>
+                        <p>Teamwork</p>
+                    </div>
+                    <div class="skill-card">
+                        <h5>Web Development</h5>
+                        <p>HTML, CSS, JavaScript</p>
+                    </div>
+                    <div class="skill-card">
+                        <h5>Programming</h5>
+                        <p>Python, PHP, Java</p>
+                    </div>
+                    <div class="skill-card">
+                        <h5>Database</h5>
+                        <p>MySQL</p>
+                    </div>
+                    <div class="skill-card">
+                        <h5>Design</h5>
+                        <p>PowerPoint & Canva</p>
+                    </div>
+                    <div class="skill-card">
+                        <h5>Tools</h5>
+                        <p>Git & VS Code</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="publication" class="content-item hidden">
+                <h2>Basket</h2>
+                <p>Bass 2024 <br>
+                    Rajawali 2024-2025
+                </p>
+            </div>
+        </section>
+
+        <aside>
+            <h3>Hobbies</h3>
+            <div class="hobbies-container">
+                <div class="hobby-card">
+                    <i class="fa-solid fa-gamepad"></i>
+                    <span>Gaming - Mobile Legends, Roblox</span>
+                </div>
+                <div class="hobby-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Programing - Programmer Pemula</span>
+                </div>
+                <div class="hobby-card">
+                    <i class="fa-solid fa-table-tennis-paddle-ball"></i>
+                    <span>Badminton - bermain biasa</span>
+                </div>
+                <div class="hobby-card">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Digital Reading - membaca buku cerita</span>
+                </div>
+                <div class="hobby-card">
+                    <i class="fa-solid fa-film"></i>
+                    <span>Watching Movies - Film Horor & Action</span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="social-link">
+                <a href="https://www.instagram.com/adelioo_33/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@ozoratobing2864" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://github.com/ozoratobing-prog" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/2Ozora" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="copyright">
+                <p>Copyright &copy; 2025. Rajawali</p>
+            </div>
+            <div class="footer-info">
+                <h4>Adelio WEB</h4>
+                <p>Let's Go</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showContent(id) {
+            const contentItems = document.querySelectorAll('.content-item');
+            contentItems.forEach(item => {
+                item.classList.add('hidden');
+            });
+
+            const selectedContent = document.getElementById(id);
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            showContent('biodata');
+        });
+    </script>
+</body>
+</html>
